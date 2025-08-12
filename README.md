@@ -2,6 +2,10 @@
 
 # 💬 Bmessages - Better Neovim Messages
 
+*This is a refilled fork of a repository [bmessages.nvim](https://github.com/ariel-frischer/bmessages.nvim)*
+
+*All rights belong to its creator https://github.com/ariel-frischer*
+
 https://github.com/ariel-frischer/bmessages.nvim/assets/19893395/10ae410d-7d0d-4568-9c27-dc7ca6f89137
 
 ## ✨ Features
